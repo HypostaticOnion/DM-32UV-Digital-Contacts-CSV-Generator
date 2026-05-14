@@ -1,4 +1,4 @@
-=============================================================================
+============================================================================
 
 SCRIPT: DM-32UV Digital Contacts CSV Generator
 
@@ -8,7 +8,7 @@ PURPOSE: Use Python to automate the retrieval, merging, and formatting of DMR co
          from RadioID.net and the FCC Universal Licensing System (ULS) for 
          import into DM32 UV CPS radio software.
          
-=============================================================================
+============================================================================
 
 
 
@@ -35,7 +35,7 @@ PART 4: Format Data for DM-32UV CPS Import
 Imports the data from the 'RADIOID_FCC_MERGED.csv' and formats to what the DM-32UV CPS is looking for and exports to 'DMR_CONTACTS_IMPORT.csv'.
 
 
-=============================================================================
+============================================================================
 
 
 
