@@ -1,9 +1,10 @@
 """
 =============================================================================
-SCRIPT: RadioID_FCCULS_v1_00_20260514.py
-PURPOSE: Automate the retrieval, merging, and formatting of DMR contact data 
+SCRIPT: DM-32UV Digital Contacts CSV Generator
+AUTHOR: Tyler L, callsign KR4DSO
+PURPOSE: Use Python to automate the retrieval, merging, and formatting of DMR contact data 
          from RadioID.net and the FCC Universal Licensing System (ULS) for 
-         import into DM32 UV CPS radio software.
+         import into DM-32UV CPS radio software.
 =============================================================================
 """
 
@@ -229,7 +230,7 @@ def main():
         print(f"Error saving merged output file: {e}")
 
     # =========================================================
-    # PART 4: Format Data for DM32 UV CPS Import
+    # PART 4: Format Data for DM-32UV CPS Import
     # =========================================================
     print("Formatting data for final CSV import structure...")
     formatted_records = []
